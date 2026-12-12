@@ -6,7 +6,7 @@ require (
 	github.com/fluxcd/pkg/runtime v0.117.0
 	github.com/go-logr/logr v1.4.4
 	github.com/onsi/ginkgo/v2 v2.36.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 	github.com/spf13/pflag v1.1.0
 	go.mongodb.org/mongo-driver v1.17.10
 	golang.org/x/crypto v0.60.0
