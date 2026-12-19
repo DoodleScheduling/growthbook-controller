@@ -9,7 +9,7 @@ require (
 	github.com/onsi/gomega v1.45.1
 	github.com/spf13/pflag v1.1.0
 	go.mongodb.org/mongo-driver v1.17.10
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	golang.org/x/exp v0.0.0-20260824195058-e88cd73687aa
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
